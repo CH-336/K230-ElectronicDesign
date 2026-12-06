@@ -1,0 +1,15 @@
+raw_videos/**/*.mp4
+raw_videos/**/*.mov
+raw_videos/**/*.mkv
+dataset/images/**
+dataset/labels/**
+runs/**
+weights/**
+*.pt
+*.onnx
+data_runtime.yaml
+manifests/frames_manifest.csv
+manifests/prelabel_review.csv
+!raw_videos/**/README.md
+!dataset/README.md
+

@@ -1,0 +1,2 @@
+- [ ] Read the problem statement.
+- [ ] Define the first static vision test.

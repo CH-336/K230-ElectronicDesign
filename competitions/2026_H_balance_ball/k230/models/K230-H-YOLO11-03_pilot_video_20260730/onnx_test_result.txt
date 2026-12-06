@@ -1,0 +1,4 @@
+input=1x3x320x320
+output=(1, 5, 2100)
+detections=1
+score=0.917357 xyxy=(44.67, 143.78, 56.83, 155.35)

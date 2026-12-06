@@ -1,0 +1,31 @@
+{
+  "status": "SIMULATION_CANDIDATE_ONLY",
+  "source": "tuned_controller_pass3_refined.json",
+  "rounding": "Values rounded to the decimal constants compiled into STM32-H11",
+  "controller": {
+    "kp": 1.14652,
+    "kv": 4.84786,
+    "vmax_plus": 6.66989,
+    "vmax_minus": 7.36822,
+    "brake_accel_plus": 2.29127,
+    "brake_accel_minus": 2.24966,
+    "stop_margin_cm": 0.63195,
+    "friction_feedforward_deg": 1.45257,
+    "static_min_positive_deg": 6.31718,
+    "static_min_negative_deg": 4.40968,
+    "static_error_cm": 0.32,
+    "static_speed_cmps": 0.75,
+    "terminal_distance_cm": 0.56029,
+    "terminal_motor_limit_deg": 6.62450,
+    "integral_gain": 0.92965,
+    "integral_limit_deg": 1.77158,
+    "relative_motor_limit_deg": 10.0,
+    "slew_deg_per_second": 160.0,
+    "plus_window_cm": 0.72,
+    "plus_speed_cmps": 2.6,
+    "plus_settle_s": 0.06,
+    "final_window_cm": 0.76613,
+    "final_speed_cmps": 2.24019,
+    "final_settle_s": 0.3
+  }
+}

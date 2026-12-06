@@ -1,0 +1,28 @@
+H题钢球YOLO本地训练环境自检记录
+日期：2026-07-30
+
+硬件：
+- NVIDIA GeForce RTX 4060 Laptop GPU
+- 显存：8.0 GB
+- NVIDIA驱动：596.49
+
+隔离环境：
+- <VENV_PATH>
+- Python 3.11.9
+- PyTorch 2.11.0+cu128
+- torchvision 0.26.0+cu128
+- Ultralytics 8.4.96
+- OpenCV 5.0.0
+- FFmpeg 8.1.2
+
+执行证据：
+- torch.cuda.is_available() == True
+- CUDA矩阵运算完成
+- 官方yolo11n.pt下载完成
+- 本地测试图在device=0完成320输入推理
+- 该次推理约6.40 ms（仅PC单图环境自检，不代表训练速度或K230速度）
+
+结论：
+本地4060已具备YOLO11训练和推理条件。尚未对本轮视频数据集进行抽帧、人工标注
+或正式训练，也尚未产生本轮best.pt、ONNX或KModel。
+

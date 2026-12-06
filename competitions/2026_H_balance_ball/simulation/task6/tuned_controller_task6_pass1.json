@@ -1,0 +1,40 @@
+{
+  "status": "SIMULATION_CANDIDATE_ONLY",
+  "seed": 20260801,
+  "optimizer": {
+    "iterations": 18,
+    "population": 5,
+    "design_count": 28,
+    "evaluations": 1413,
+    "objective": 18.535806514225072,
+    "success": false,
+    "message": "Maximum number of iterations has been exceeded."
+  },
+  "controller": {
+    "kp": 3.4654374050263597,
+    "kd": 3.937715098479745,
+    "ki": 1.5837520820505357,
+    "integral_limit_deg": 2.434971862556843,
+    "integral_leak_per_s": 0.015,
+    "static_min_positive_deg": 6.227966742156324,
+    "static_min_negative_deg": 4.789582934897551,
+    "static_error_cm": 0.18127538324903025,
+    "static_speed_cmps": 0.5131053581518823,
+    "quiet_error_cm": 0.10990200195514332,
+    "relative_motor_limit_deg": 7.727238375738662,
+    "slew_deg_per_second": 208.1624049945647,
+    "velocity_filter_alpha": 0.6443639619748329
+  },
+  "validation": {
+    "count": 800,
+    "pass_count": 795,
+    "pass_rate": 0.99375,
+    "maximum_abs_error_cm": 1.2240285814358356,
+    "mean_maximum_abs_error_cm": 0.37722796193810476,
+    "mean_rms_error_cm": 0.18621775916854783,
+    "maximum_lap_time_s": 29.191323740511393,
+    "failure_reasons": {
+      "error_limit": 5
+    }
+  }
+}

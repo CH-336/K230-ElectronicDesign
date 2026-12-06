@@ -1,0 +1,59 @@
+{
+  "status": "SIMULATION_CANDIDATE_ONLY",
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of iterations has been exceeded.",
+  "objective": 26.684000000000005,
+  "controller": {
+    "kp": 0.6919146679692649,
+    "kv": 4.287130772850615,
+    "vmax_plus": 6.000383277201758,
+    "vmax_minus": 7.927005793320497,
+    "brake_accel_plus": 3.645815266006944,
+    "brake_accel_minus": 4.983817337230313,
+    "stop_margin_cm": 0.5715327202058068,
+    "friction_feedforward_deg": 0.28843440866189607,
+    "static_min_positive_deg": 6.872779337251314,
+    "static_min_negative_deg": 4.393360660820403,
+    "static_error_cm": 0.32,
+    "static_speed_cmps": 0.75,
+    "integral_gain": 1.0471130540845324,
+    "integral_limit_deg": 1.1973618524825649,
+    "relative_motor_limit_deg": 10.0,
+    "slew_deg_per_second": 160.0,
+    "plus_window_cm": 0.72,
+    "plus_speed_cmps": 2.6,
+    "plus_settle_s": 0.06,
+    "final_window_cm": 0.62,
+    "final_speed_cmps": 2.5,
+    "final_settle_s": 0.3
+  },
+  "design_ensemble": {
+    "count": 36,
+    "pass_count": 36,
+    "reasons": {
+      "pass": 36
+    }
+  },
+  "validation": {
+    "count": 3000,
+    "pass_count": 2786,
+    "pass_rate": 0.9286666666666666,
+    "reasons": {
+      "pass": 2786,
+      "final_actual_error": 132,
+      "minus_not_settled": 54,
+      "late": 28
+    },
+    "finish_time_min_s": 3.36,
+    "finish_time_mean_s": 4.028176597272075,
+    "finish_time_max_s": 4.98,
+    "maximum_x_range_cm": [
+      4.174410676715627,
+      5.90547840426056
+    ],
+    "minimum_x_range_cm": [
+      -6.633977963749095,
+      -4.402071458146836
+    ]
+  }
+}

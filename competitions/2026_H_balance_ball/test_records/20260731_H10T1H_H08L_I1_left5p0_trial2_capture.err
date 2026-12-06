@@ -1,0 +1,5 @@
+<PROJECT_ROOT>\competitions\2026_H_balance_ball\tools\capture_h10t_com.ps1 : 找不
+到与参数名称“PortName”匹配的参数。
+    + CategoryInfo          : InvalidArgument: (:) [capture_h10t_com.ps1]，ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NamedParameterNotFound,capture_h10t_com.ps1
+ 

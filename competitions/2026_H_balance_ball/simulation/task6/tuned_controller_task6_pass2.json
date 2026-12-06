@@ -1,0 +1,42 @@
+{
+  "status": "SIMULATION_CANDIDATE_ONLY",
+  "source": "tuned_controller_task6_pass1.json",
+  "seed": 20260802,
+  "refinement": {
+    "screening_count": 1800,
+    "adversarial_count": 56,
+    "ordinary_design_count": 24,
+    "candidate_count": 220,
+    "best_score": 110.62709738476124,
+    "design_pass_count": 78,
+    "design_count": 80,
+    "design_maximum_abs_error_cm": 1.312560363161467
+  },
+  "controller": {
+    "kp": 4.980049853291517,
+    "kd": 4.601109270356747,
+    "ki": 2.1089081469449233,
+    "integral_limit_deg": 3.386197305662625,
+    "integral_leak_per_s": 0.015,
+    "static_min_positive_deg": 6.678099982599828,
+    "static_min_negative_deg": 4.573959844993216,
+    "static_error_cm": 0.341263598198858,
+    "static_speed_cmps": 0.47870164050736197,
+    "quiet_error_cm": 0.0719999139187396,
+    "relative_motor_limit_deg": 9.301294317541494,
+    "slew_deg_per_second": 205.14864808149346,
+    "velocity_filter_alpha": 0.7817998747711309
+  },
+  "validation": {
+    "count": 2000,
+    "pass_count": 1996,
+    "pass_rate": 0.998,
+    "maximum_abs_error_cm": 1.2618818730866679,
+    "mean_maximum_abs_error_cm": 0.3788341876618386,
+    "mean_rms_error_cm": 0.17297303755986917,
+    "maximum_lap_time_s": 29.189981984093258,
+    "failure_reasons": {
+      "error_limit": 4
+    }
+  }
+}

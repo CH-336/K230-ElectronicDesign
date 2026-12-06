@@ -1,0 +1,299 @@
+{
+  "status": "SIMULATION_ONLY_NOT_HARDWARE_PROOF",
+  "controller_source": "tuned_controller_task6_final.json",
+  "primary_seed": 20260810,
+  "criteria": {
+    "lap_time_s": "<= 30.0",
+    "entire_lap_absolute_error_cm": "< 1.0",
+    "target_range_cm": "[-8.0, +8.0]",
+    "calibrated_level_residual_deg": "[-0.18, +0.18]"
+  },
+  "model_boundary": {
+    "line_following": "lap time and wheel-command disturbance schedule only; saved line sensor/A-point source was not available",
+    "feedforward": "estimated from wheel speed/differential commands with 0--80 ms typical lead, up to 20 ms lag, scale/bias/noise errors",
+    "unpredictable_collision": "not guaranteed; severe floor impacts require a separate test"
+  },
+  "controller": {
+    "kp": 4.86171,
+    "kd": 3.54788,
+    "ki": 1.52585,
+    "integral_limit_deg": 2.82408,
+    "integral_leak_per_s": 0.015,
+    "static_min_positive_deg": 6.9977,
+    "static_min_negative_deg": 4.76702,
+    "static_error_cm": 0.2965,
+    "static_speed_cmps": 0.49018,
+    "quiet_error_cm": 0.06693,
+    "relative_motor_limit_deg": 10.0,
+    "slew_deg_per_second": 220.0,
+    "velocity_filter_alpha": 0.71664,
+    "drive_feedforward_deg_per_cmps2": 0.5
+  },
+  "primary": {
+    "count": 10000,
+    "pass_count": 9991,
+    "pass_rate": 0.9991,
+    "failure_reasons": {
+      "error_limit": 9
+    },
+    "maximum_abs_error_cm": 1.3306603334215792,
+    "p99_9_maximum_abs_error_cm": 0.953282757331297,
+    "p99_maximum_abs_error_cm": 0.7073562559939699,
+    "p95_maximum_abs_error_cm": 0.5426023950163654,
+    "mean_maximum_abs_error_cm": 0.2537262786250021,
+    "mean_rms_error_cm": 0.13316002871651036,
+    "minimum_lap_time_s": 23.501607885377393,
+    "maximum_lap_time_s": 29.199315820846774,
+    "maximum_abs_relative_command_deg": 10.0,
+    "target_bands": {
+      "(+2,+5]": {
+        "count": 1858,
+        "pass_count": 1857,
+        "maximum_abs_error_cm": 1.1165814730652284
+      },
+      "(+5,+8]": {
+        "count": 1890,
+        "pass_count": 1889,
+        "maximum_abs_error_cm": 1.0032526027622772
+      },
+      "[-2,+2]": {
+        "count": 2490,
+        "pass_count": 2487,
+        "maximum_abs_error_cm": 1.182910963241679
+      },
+      "[-5,-2)": {
+        "count": 1889,
+        "pass_count": 1888,
+        "maximum_abs_error_cm": 1.063082628873003
+      },
+      "[-8,-5)": {
+        "count": 1873,
+        "pass_count": 1870,
+        "maximum_abs_error_cm": 1.3306603334215792
+      }
+    }
+  },
+  "h10t1j_gain_baseline_same_scenarios": {
+    "count": 10000,
+    "pass_count": 7545,
+    "pass_rate": 0.7545,
+    "failure_reasons": {
+      "error_limit": 2455
+    },
+    "maximum_abs_error_cm": 2.9422468052172928,
+    "p99_9_maximum_abs_error_cm": 2.333277998443708,
+    "p99_maximum_abs_error_cm": 2.000677948482995,
+    "p95_maximum_abs_error_cm": 1.599500131058638,
+    "mean_maximum_abs_error_cm": 0.6590439032769624,
+    "mean_rms_error_cm": 0.3548093069763821,
+    "minimum_lap_time_s": 23.501607885377393,
+    "maximum_lap_time_s": 29.199315820846774,
+    "maximum_abs_relative_command_deg": 10.0,
+    "target_bands": {
+      "(+2,+5]": {
+        "count": 1858,
+        "pass_count": 1414,
+        "maximum_abs_error_cm": 2.609447335908758
+      },
+      "(+5,+8]": {
+        "count": 1890,
+        "pass_count": 1384,
+        "maximum_abs_error_cm": 2.8790927483317557
+      },
+      "[-2,+2]": {
+        "count": 2490,
+        "pass_count": 1904,
+        "maximum_abs_error_cm": 2.5052887584956234
+      },
+      "[-5,-2)": {
+        "count": 1889,
+        "pass_count": 1443,
+        "maximum_abs_error_cm": 2.2587868057341858
+      },
+      "[-8,-5)": {
+        "count": 1873,
+        "pass_count": 1400,
+        "maximum_abs_error_cm": 2.9422468052172928
+      }
+    }
+  },
+  "severity_1p15": {
+    "count": 2000,
+    "pass_count": 1995,
+    "pass_rate": 0.9975,
+    "failure_reasons": {
+      "error_limit": 5
+    },
+    "maximum_abs_error_cm": 1.1814879086547903,
+    "p99_9_maximum_abs_error_cm": 1.119678326448705,
+    "p99_maximum_abs_error_cm": 0.8491626371197336,
+    "p95_maximum_abs_error_cm": 0.6227394563545259,
+    "mean_maximum_abs_error_cm": 0.29385313073900116,
+    "mean_rms_error_cm": 0.14859006142126835,
+    "minimum_lap_time_s": 23.501111415537203,
+    "maximum_lap_time_s": 29.19602547916879,
+    "maximum_abs_relative_command_deg": 10.0,
+    "target_bands": {
+      "(+2,+5]": {
+        "count": 362,
+        "pass_count": 359,
+        "maximum_abs_error_cm": 1.1320124440494714
+      },
+      "(+5,+8]": {
+        "count": 338,
+        "pass_count": 337,
+        "maximum_abs_error_cm": 1.1814879086547903
+      },
+      "[-2,+2]": {
+        "count": 500,
+        "pass_count": 499,
+        "maximum_abs_error_cm": 1.119678326448705
+      },
+      "[-5,-2)": {
+        "count": 410,
+        "pass_count": 410,
+        "maximum_abs_error_cm": 0.8958288807084562
+      },
+      "[-8,-5)": {
+        "count": 390,
+        "pass_count": 390,
+        "maximum_abs_error_cm": 0.9934806215034495
+      }
+    }
+  },
+  "uncalibrated_level_plus_minus_0p8deg": {
+    "count": 2000,
+    "pass_count": 2000,
+    "pass_rate": 1.0,
+    "failure_reasons": {},
+    "maximum_abs_error_cm": 0.9058776337299106,
+    "p99_9_maximum_abs_error_cm": 0.8355615400888937,
+    "p99_maximum_abs_error_cm": 0.6784681820044156,
+    "p95_maximum_abs_error_cm": 0.5470100930640251,
+    "mean_maximum_abs_error_cm": 0.25628649603771914,
+    "mean_rms_error_cm": 0.13698538747535097,
+    "minimum_lap_time_s": 23.5049001930104,
+    "maximum_lap_time_s": 29.199995349497797,
+    "maximum_abs_relative_command_deg": 10.0,
+    "target_bands": {
+      "(+2,+5]": {
+        "count": 355,
+        "pass_count": 355,
+        "maximum_abs_error_cm": 0.7807652313731408
+      },
+      "(+5,+8]": {
+        "count": 360,
+        "pass_count": 360,
+        "maximum_abs_error_cm": 0.8292759043246019
+      },
+      "[-2,+2]": {
+        "count": 549,
+        "pass_count": 549,
+        "maximum_abs_error_cm": 0.8883796197137435
+      },
+      "[-5,-2)": {
+        "count": 369,
+        "pass_count": 369,
+        "maximum_abs_error_cm": 0.8349422835766025
+      },
+      "[-8,-5)": {
+        "count": 367,
+        "pass_count": 367,
+        "maximum_abs_error_cm": 0.9058776337299106
+      }
+    }
+  },
+  "nominal": {
+    "success": true,
+    "reason": "pass",
+    "lap_time_s": 26.0,
+    "desired_target_cm": 5.0,
+    "controller_target_cm": 5.0,
+    "maximum_abs_error_cm": 0.0,
+    "rms_error_cm": 0.0,
+    "final_error_cm": 0.0,
+    "maximum_x_cm": 5.0,
+    "minimum_x_cm": 5.0,
+    "maximum_abs_relative_command_deg": 9.316430223265701,
+    "first_violation_time_s": null
+  },
+  "worst_primary": {
+    "success": false,
+    "reason": "error_limit",
+    "lap_time_s": 28.41499015185104,
+    "desired_target_cm": -5.5446524197679,
+    "controller_target_cm": -5.530401355441514,
+    "maximum_abs_error_cm": 1.3306603334215792,
+    "rms_error_cm": 0.43437504150563583,
+    "final_error_cm": -0.17857507239823533,
+    "maximum_x_cm": -4.2139920863463205,
+    "minimum_x_cm": -6.126288545920532,
+    "maximum_abs_relative_command_deg": 10.0,
+    "first_violation_time_s": 27.060000000000002
+  },
+  "worst_primary_plant": {
+    "accel_gain": 1.3401684622806975,
+    "viscous_damping": 0.23476144117854714,
+    "dynamic_friction_deg": 0.3447469676829294,
+    "breakaway_positive_deg": 4.308039225680642,
+    "breakaway_negative_deg": 3.7907653349102874,
+    "local_stiction_extra_deg": 0.6106523454354031,
+    "level_error_deg": -0.16432398879346796,
+    "track_bias_deg": 0.1835316064175515,
+    "track_wave_deg": 0.14924668889047477,
+    "track_wave_phase": -0.3252688418808951,
+    "actuator_tau_s": 0.09321657096124,
+    "command_delay_s": 0.09022981819676743,
+    "linkage_backlash_deg": 0.3979386863198314,
+    "vision_latency_s": 0.03627270078702016,
+    "vision_noise_cm": 0.015213788537507995,
+    "vision_scale": 1.0142626986664007,
+    "vision_offset_cm": -0.06759551990880563,
+    "drop_probability": 0.0006715444804527399
+  },
+  "worst_primary_drive": {
+    "lap_time_s": 28.41499015185104,
+    "centripetal_accel_cmps2": 2.4204014031120464,
+    "centripetal_sign": 1.0,
+    "start_ramp_s": 1.153527412553625,
+    "stop_ramp_s": 0.8809282167097531,
+    "ripple_accel_cmps2": 0.6381026786519632,
+    "ripple_frequency_hz": 0.9762680593053152,
+    "ripple_phase": 0.6744623683703614,
+    "second_ripple_ratio": 0.4363582142530359,
+    "shock_times_s": [
+      5.838616259779811,
+      13.716179798217661,
+      18.69430843299316,
+      22.345849376572456,
+      22.540973297877365
+    ],
+    "shock_amplitudes_cmps2": [
+      1.9511284165798666,
+      -2.9926969431191366,
+      -3.9711788819984317,
+      -1.8368377057793577,
+      -1.0715614567314042
+    ],
+    "shock_widths_s": [
+      0.10195289707387452,
+      0.12399577004180184,
+      0.11577502780961477,
+      0.10460772092186683,
+      0.09075307702072799
+    ],
+    "feedforward_scale": 0.9206613667675483,
+    "feedforward_delay_s": -0.015216881016076642,
+    "feedforward_bias_cmps2": 0.03706930351403126,
+    "feedforward_noise_cmps2": 0.19635274739163866,
+    "feedforward_noise_frequency_hz": 1.1445626243747211,
+    "feedforward_noise_phase": -0.02731639931587093
+  },
+  "worst_primary_initial": {
+    "desired_target_cm": -5.5446524197679,
+    "controller_target_error_cm": 0.01425106432638594,
+    "placement_error_cm": -0.08165132345919102,
+    "initial_velocity_cmps": 0.06130515761752056,
+    "prehold_s": 1.0
+  }
+}

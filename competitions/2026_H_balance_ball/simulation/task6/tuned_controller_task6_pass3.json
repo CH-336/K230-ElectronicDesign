@@ -1,0 +1,43 @@
+{
+  "status": "SIMULATION_CANDIDATE_ONLY",
+  "source": "tuned_controller_task6_pass2.json",
+  "seed": 20260803,
+  "refinement": {
+    "screening_count": 2200,
+    "adversarial_count": 72,
+    "ordinary_design_count": 24,
+    "candidate_count": 240,
+    "best_score": 46.02706316915492,
+    "design_pass_count": 96,
+    "design_count": 96,
+    "design_maximum_abs_error_cm": 0.8061829644181038
+  },
+  "controller": {
+    "kp": 4.861706816217948,
+    "kd": 3.5478834564282233,
+    "ki": 1.525847283190259,
+    "integral_limit_deg": 2.8240848568566834,
+    "integral_leak_per_s": 0.015,
+    "static_min_positive_deg": 6.997696317210071,
+    "static_min_negative_deg": 4.767023896658131,
+    "static_error_cm": 0.2964994631202327,
+    "static_speed_cmps": 0.49017725564809156,
+    "quiet_error_cm": 0.06693078302197322,
+    "relative_motor_limit_deg": 8.24067508499771,
+    "slew_deg_per_second": 195.7640834519944,
+    "velocity_filter_alpha": 0.716639195678715,
+    "drive_feedforward_deg_per_cmps2": 0.5689124991337143
+  },
+  "validation": {
+    "count": 3000,
+    "pass_count": 2999,
+    "pass_rate": 0.9996666666666667,
+    "maximum_abs_error_cm": 1.0379770247259086,
+    "mean_maximum_abs_error_cm": 0.2509955315603967,
+    "mean_rms_error_cm": 0.13284772292946734,
+    "maximum_lap_time_s": 29.198415970506858,
+    "failure_reasons": {
+      "error_limit": 1
+    }
+  }
+}

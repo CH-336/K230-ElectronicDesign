@@ -1,0 +1,72 @@
+generation=1 score=29.132 convergence=0.00400
+generation=5 score=28.219 convergence=0.00377
+generation=10 score=27.923 convergence=0.00359
+generation=15 score=27.923 convergence=0.00388
+generation=20 score=27.923 convergence=0.00417
+generation=25 score=27.857 convergence=0.00463
+generation=30 score=27.827 convergence=0.00592
+generation=35 score=27.736 convergence=0.01836
+generation=40 score=27.736 convergence=0.01833
+generation=45 score=27.736 convergence=0.40922
+generation=50 score=27.729 convergence=0.41915
+{
+  "status": "SIMULATION_CANDIDATE_ONLY",
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of iterations has been exceeded.",
+  "objective": 27.72875,
+  "controller": {
+    "kp": 1.3597043266026207,
+    "kv": 4.852570640083196,
+    "vmax_plus": 6.064026619703859,
+    "vmax_minus": 7.667865936597149,
+    "brake_accel_plus": 2.9119437512697988,
+    "brake_accel_minus": 3.4427703931701816,
+    "stop_margin_cm": 0.6155616081992421,
+    "friction_feedforward_deg": 0.9279859860844342,
+    "static_min_positive_deg": 6.267595419185413,
+    "static_min_negative_deg": 4.194624086990039,
+    "static_error_cm": 0.32,
+    "static_speed_cmps": 0.75,
+    "terminal_distance_cm": 0.6567376930240443,
+    "terminal_motor_limit_deg": 6.233617882182225,
+    "integral_gain": 1.138261232488053,
+    "integral_limit_deg": 2.443693376444852,
+    "relative_motor_limit_deg": 10.0,
+    "slew_deg_per_second": 160.0,
+    "plus_window_cm": 0.72,
+    "plus_speed_cmps": 2.6,
+    "plus_settle_s": 0.06,
+    "final_window_cm": 0.62,
+    "final_speed_cmps": 2.0,
+    "final_settle_s": 0.3
+  },
+  "design_ensemble": {
+    "count": 48,
+    "pass_count": 48,
+    "reasons": {
+      "pass": 48
+    }
+  },
+  "validation": {
+    "count": 5000,
+    "pass_count": 4784,
+    "pass_rate": 0.9568,
+    "reasons": {
+      "pass": 4784,
+      "minus_not_settled": 199,
+      "late": 12,
+      "final_actual_error": 5
+    },
+    "finish_time_min_s": 3.56,
+    "finish_time_mean_s": 4.261162207357859,
+    "finish_time_max_s": 4.98,
+    "maximum_x_range_cm": [
+      4.180635200180351,
+      6.078332902190821
+    ],
+    "minimum_x_range_cm": [
+      -6.703461743203212,
+      -4.279725549461993
+    ]
+  }
+}

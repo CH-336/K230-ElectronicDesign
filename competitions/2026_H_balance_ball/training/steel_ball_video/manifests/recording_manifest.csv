@@ -1,0 +1,13 @@
+enabled,split,session_id,filename,sample_fps,scenario,status,notes
+1,train,train_01_static,train_01_static.mp4,4,ball_static_left_center_right,planned,
+1,train,train_02_slow_lr,train_02_slow_lr.mp4,4,slow_left_to_right,planned,
+1,train,train_03_slow_rl,train_03_slow_rl.mp4,4,slow_right_to_left,planned,
+1,train,train_04_fast,train_04_fast.mp4,8,fast_both_directions,planned,
+1,train,train_05_reverse,train_05_reverse.mp4,8,acceleration_deceleration_reversal,planned,
+1,train,train_06_light_change,train_06_light_change.mp4,4,lighting_and_reflection_change,planned,
+1,train,train_07_vibration,train_07_vibration.mp4,4,chassis_or_motor_vibration,planned,
+1,train,train_08_empty_pipe,train_08_empty_pipe.mp4,4,empty_pipe_hard_negatives,planned,
+1,val,val_01_normal,val_01_normal.mp4,4,unseen_normal_session,planned,
+1,val,val_02_fast_light,val_02_fast_light.mp4,8,unseen_fast_and_light_change,planned,
+1,test,test_01_unseen,test_01_unseen.mp4,4,final_unseen_session,planned,
+

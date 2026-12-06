@@ -1,0 +1,22 @@
+{
+  "status": "SIMULATION_CANDIDATE_ONLY",
+  "source": "tuned_controller_task6_pass3.json plus independent feedforward/limit sweep",
+  "controller": {
+    "kp": 4.0,
+    "kd": 3.4,
+    "ki": 1.52585,
+    "integral_limit_deg": 2.82408,
+    "integral_leak_per_s": 0.015,
+    "static_min_positive_deg": 6.99770,
+    "static_min_negative_deg": 4.76702,
+    "static_error_cm": 0.65,
+    "static_speed_cmps": 0.49018,
+    "quiet_error_cm": 0.28,
+    "relative_motor_limit_deg": 10.0,
+    "slew_deg_per_second": 220.0,
+    "velocity_filter_alpha": 0.71664,
+    "drive_feedforward_deg_per_cmps2": 0.70,
+    "drive_feedforward_boost_deg_per_cmps2": 0.70,
+    "drive_feedforward_boost_threshold_cmps2": 4.0
+  }
+}

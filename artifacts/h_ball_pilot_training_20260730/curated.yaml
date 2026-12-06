@@ -1,0 +1,5 @@
+path: .\artifacts\h_ball_pilot_training_20260730\dataset_curated_v2
+train: images/train
+val: images/val
+names:
+  0: steel_ball

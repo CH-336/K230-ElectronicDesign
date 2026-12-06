@@ -1,0 +1,16 @@
+warn: Nncase.Hosting.PluginLoader[0]
+      NNCASE_PLUGIN_PATH is not set.
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <TEMP_DIR>\nncase_src_v2.9.0\src\Nncase.Cli\bin\Release\net7.0\
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+Algorithm       Hash                                                                   Path                            
+---------       ----                                                                   ----                            
+SHA256          989EF10F814E49A5F1BF2939189B156D217EF5993DE3040B7B91A79A58E65455       <USER_HOME>\Desktop\K230_Elec...
+
+

@@ -1,0 +1,38 @@
+{
+  "status": "SIMULATION_ONLY",
+  "controller_json": "<PROJECT_ROOT>\\competitions\\2026_H_balance_ball\\simulation\\task3\\tuned_controller_h11_rounded.json",
+  "controller_json_sha256": "D7C3BE5E6936A4FC6BC55CEA304579921FC775C6159F9379AB1758348E0C4117",
+  "simulator_sha256": "24FB7D260FB08ACF2DED6538D69F3C9D8CD777D0DECCE60A8B5739FF46DF4E48",
+  "count": 10000,
+  "pass_count": 9688,
+  "pass_rate": 0.9688,
+  "reasons": {
+    "pass": 9688,
+    "late": 208,
+    "minus_not_settled": 33,
+    "final_actual_error": 71
+  },
+  "finish_time_s": {
+    "min": 3.86,
+    "mean": 4.487611478117259,
+    "max": 4.98
+  },
+  "maximum_x_cm": {
+    "min": 4.168525619936457,
+    "max": 5.731950316622904
+  },
+  "minimum_x_cm": {
+    "min": -5.956929459465538,
+    "max": -4.207701918920664
+  },
+  "h09_cross_check": {
+    "count": 1000,
+    "pass_count": 764,
+    "reasons": {
+      "pass": 764,
+      "minus_not_settled": 166,
+      "late": 69,
+      "plus_not_qualified": 1
+    }
+  }
+}

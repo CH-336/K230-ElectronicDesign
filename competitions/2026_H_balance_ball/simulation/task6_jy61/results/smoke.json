@@ -1,0 +1,752 @@
+{
+  "status": "SIMULATION_ONLY_NOT_HARDWARE_PROOF",
+  "model": {
+    "architecture": "JY61 on STM32 USART2; no MSP wheel-command input",
+    "stationary_bias_calibration": "one-second prehold, at least 10 valid samples",
+    "sample_period_s": "random 0.008--0.020",
+    "latency_s": "random 0.006--0.025, always reactive and never predictive",
+    "quantisation_cmps2": 0.48,
+    "noise_std_cmps2": "random 0.25--0.90",
+    "vibration_cmps2": "random 0.15--1.20 at 8--28 Hz",
+    "bias_cmps2": "random -1.5--+1.5, estimated during prehold",
+    "drop_probability": "random 0--0.015 per sample",
+    "firmware_boundary": "near-target H16 hold law; H11 far-profile switch not reproduced exactly"
+  },
+  "selection_rule": "maximum passes, then lower p99, worst and mean maximum error",
+  "search": {
+    "seed": 20260801,
+    "count": 100,
+    "baseline": {
+      "count": 100,
+      "pass_count": 76,
+      "maximum_abs_error_cm": 1.8314353225766515,
+      "p99_maximum_abs_error_cm": 1.646789878593835,
+      "p95_maximum_abs_error_cm": 1.4356073379468808,
+      "mean_maximum_abs_error_cm": 0.599107379000773,
+      "mean_rms_error_cm": 0.2446976304627791,
+      "maximum_abs_feedforward_deg": 0.0
+    },
+    "coarse_best_five": [
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.5,
+          "imu_filter_alpha": 0.3
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8906050603540265,
+          "mean_maximum_abs_error_cm": 0.3089845203871031,
+          "mean_rms_error_cm": 0.14060647934247988,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.65,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.5,
+          "imu_filter_alpha": 0.3
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.9292964701525537,
+          "mean_maximum_abs_error_cm": 0.33659117954026874,
+          "mean_rms_error_cm": 0.154117076465572,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.65,
+          "imu_feedforward_limit_deg": 2.0,
+          "imu_deadband_cmps2": 0.5,
+          "imu_filter_alpha": 0.3
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.9562948507388143,
+          "mean_maximum_abs_error_cm": 0.3691269038130293,
+          "mean_rms_error_cm": 0.1606229368087442,
+          "maximum_abs_feedforward_deg": 2.0
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 1.0,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.5,
+          "imu_filter_alpha": 0.3
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 95,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.9791880500438097,
+          "mean_maximum_abs_error_cm": 0.32082971739112726,
+          "mean_rms_error_cm": 0.1457074056116648,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 1.0,
+          "imu_feedforward_limit_deg": 2.0,
+          "imu_deadband_cmps2": 0.5,
+          "imu_filter_alpha": 0.3
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 95,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8948832787503687,
+          "mean_maximum_abs_error_cm": 0.33583275235237325,
+          "mean_rms_error_cm": 0.14906684130496803,
+          "maximum_abs_feedforward_deg": 2.0
+        }
+      }
+    ],
+    "refined_all": [
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.25,
+          "imu_filter_alpha": 0.5
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8302782753504028,
+          "mean_maximum_abs_error_cm": 0.3051566342773475,
+          "mean_rms_error_cm": 0.13901547749405477,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.25,
+          "imu_filter_alpha": 0.35
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8421631098738858,
+          "mean_maximum_abs_error_cm": 0.3060264982850579,
+          "mean_rms_error_cm": 0.1416192781521583,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.25,
+          "imu_filter_alpha": 0.25
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8302782753504028,
+          "mean_maximum_abs_error_cm": 0.30677995775232786,
+          "mean_rms_error_cm": 0.1433284196652624,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.5,
+          "imu_filter_alpha": 0.35
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8562964211648025,
+          "mean_maximum_abs_error_cm": 0.30953708849331596,
+          "mean_rms_error_cm": 0.14175775163913526,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.5,
+          "imu_filter_alpha": 0.25
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8406250320551307,
+          "mean_maximum_abs_error_cm": 0.3100086475905553,
+          "mean_rms_error_cm": 0.14167548965418897,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.25,
+          "imu_filter_alpha": 0.18
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8451058198345507,
+          "mean_maximum_abs_error_cm": 0.3118348482209778,
+          "mean_rms_error_cm": 0.14398629392802073,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.5,
+          "imu_filter_alpha": 0.5
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8906050603540265,
+          "mean_maximum_abs_error_cm": 0.3119317676423082,
+          "mean_rms_error_cm": 0.14286436763695745,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.5,
+          "imu_filter_alpha": 0.18
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8486949368480787,
+          "mean_maximum_abs_error_cm": 0.3143321533870544,
+          "mean_rms_error_cm": 0.1466398973985821,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.75,
+          "imu_filter_alpha": 0.5
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8906050603540265,
+          "mean_maximum_abs_error_cm": 0.31570053412742954,
+          "mean_rms_error_cm": 0.14482341769263163,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.75,
+          "imu_filter_alpha": 0.35
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8937069338412895,
+          "mean_maximum_abs_error_cm": 0.32925401824129225,
+          "mean_rms_error_cm": 0.15251162617535027,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.75,
+          "imu_filter_alpha": 0.18
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8906050603540265,
+          "mean_maximum_abs_error_cm": 0.3318591841687252,
+          "mean_rms_error_cm": 0.15064644839567976,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 0.75,
+          "imu_filter_alpha": 0.25
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8906050603540265,
+          "mean_maximum_abs_error_cm": 0.3320906321218213,
+          "mean_rms_error_cm": 0.15183311580867123,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 1.0,
+          "imu_filter_alpha": 0.35
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.8906050603540265,
+          "mean_maximum_abs_error_cm": 0.33356791521936596,
+          "mean_rms_error_cm": 0.15214487404828098,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 1.0,
+          "imu_filter_alpha": 0.25
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 96,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.9527357526696605,
+          "mean_maximum_abs_error_cm": 0.3458356076379635,
+          "mean_rms_error_cm": 0.1550330184121994,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 1.0,
+          "imu_filter_alpha": 0.5
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 95,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.9854661303464005,
+          "mean_maximum_abs_error_cm": 0.3389391280886462,
+          "mean_rms_error_cm": 0.1542821551204245,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      },
+      {
+        "params": {
+          "kp": 2.0,
+          "kd": 1.6,
+          "ki": 0.8,
+          "integral_limit_deg": 2.5,
+          "integral_leak_per_s": 0.015,
+          "static_min_positive_deg": 7.0,
+          "static_min_negative_deg": 7.0,
+          "static_error_cm": 0.4,
+          "static_speed_cmps": 0.5,
+          "quiet_error_cm": 0.08,
+          "relative_motor_limit_deg": 10.0,
+          "slew_deg_per_second": 160.0,
+          "velocity_filter_alpha": 0.4,
+          "imu_feedforward_deg_per_cmps2": 0.8,
+          "imu_feedforward_limit_deg": 2.5,
+          "imu_deadband_cmps2": 1.0,
+          "imu_filter_alpha": 0.18
+        },
+        "summary": {
+          "count": 100,
+          "pass_count": 95,
+          "maximum_abs_error_cm": 1.646789878593835,
+          "p99_maximum_abs_error_cm": 1.4714837822189129,
+          "p95_maximum_abs_error_cm": 0.9516439288045864,
+          "mean_maximum_abs_error_cm": 0.360681650552778,
+          "mean_rms_error_cm": 0.16346602446638436,
+          "maximum_abs_feedforward_deg": 2.5
+        }
+      }
+    ]
+  },
+  "selected_controller": {
+    "kp": 2.0,
+    "kd": 1.6,
+    "ki": 0.8,
+    "integral_limit_deg": 2.5,
+    "integral_leak_per_s": 0.015,
+    "static_min_positive_deg": 7.0,
+    "static_min_negative_deg": 7.0,
+    "static_error_cm": 0.4,
+    "static_speed_cmps": 0.5,
+    "quiet_error_cm": 0.08,
+    "relative_motor_limit_deg": 10.0,
+    "slew_deg_per_second": 160.0,
+    "velocity_filter_alpha": 0.4,
+    "imu_feedforward_deg_per_cmps2": 0.8,
+    "imu_feedforward_limit_deg": 2.5,
+    "imu_deadband_cmps2": 0.25,
+    "imu_filter_alpha": 0.5
+  },
+  "independent_validation": {
+    "seed": 20270801,
+    "count": 200,
+    "baseline": {
+      "count": 200,
+      "pass_count": 150,
+      "maximum_abs_error_cm": 1.8934563057585976,
+      "p99_maximum_abs_error_cm": 1.600203688209107,
+      "p95_maximum_abs_error_cm": 1.390972064746233,
+      "mean_maximum_abs_error_cm": 0.6284339538592532,
+      "mean_rms_error_cm": 0.2475353136067291,
+      "maximum_abs_feedforward_deg": 0.0
+    },
+    "selected": {
+      "count": 200,
+      "pass_count": 188,
+      "maximum_abs_error_cm": 1.5797918061695744,
+      "p99_maximum_abs_error_cm": 1.3342914349497015,
+      "p95_maximum_abs_error_cm": 1.0664674801858158,
+      "mean_maximum_abs_error_cm": 0.34185597061605744,
+      "mean_rms_error_cm": 0.1542255402304073,
+      "maximum_abs_feedforward_deg": 2.5
+    }
+  },
+  "severity_1p15": {
+    "seed": 20280801,
+    "count": 1000,
+    "baseline": {
+      "count": 1000,
+      "pass_count": 612,
+      "maximum_abs_error_cm": 2.8205977322391385,
+      "p99_maximum_abs_error_cm": 2.2917007982345936,
+      "p95_maximum_abs_error_cm": 1.8495829628011178,
+      "mean_maximum_abs_error_cm": 0.8632845871991569,
+      "mean_rms_error_cm": 0.3548683221209368,
+      "maximum_abs_feedforward_deg": 0.0
+    },
+    "selected": {
+      "count": 1000,
+      "pass_count": 876,
+      "maximum_abs_error_cm": 2.8205977322391385,
+      "p99_maximum_abs_error_cm": 1.7896077171921325,
+      "p95_maximum_abs_error_cm": 1.355695027284618,
+      "mean_maximum_abs_error_cm": 0.4750217145702826,
+      "mean_rms_error_cm": 0.20726318203355915,
+      "maximum_abs_feedforward_deg": 2.5
+    }
+  }
+}

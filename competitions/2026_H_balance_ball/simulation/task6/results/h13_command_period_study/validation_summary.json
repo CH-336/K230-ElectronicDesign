@@ -1,0 +1,106 @@
+{
+  "status": "SIMULATION_ONLY_NOT_HARDWARE_PROOF",
+  "purpose": "Select STM32 motor absolute-position command cadence; control calculation remains 20 ms.",
+  "controller_source": "tuned_controller_task6_final.json",
+  "model_boundary": "Wheel-command disturbance/feedforward is modeled.  It must be connected to the actual line-following code before this is a full-lap firmware claim.",
+  "criteria": {
+    "lap_time_s": "<= 30.0",
+    "whole_lap_abs_error_cm": "< 1.0"
+  },
+  "common_random_scenarios": {
+    "seed": 20260801,
+    "count_per_period": 2000
+  },
+  "periods_ms": {
+    "20": {
+      "count": 2000,
+      "pass_count": 2000,
+      "pass_rate": 1.0,
+      "maximum_abs_error_cm": 0.9298691178133494,
+      "p99_maximum_abs_error_cm": 0.6411425948418454,
+      "p95_maximum_abs_error_cm": 0.4988990847254775,
+      "mean_maximum_abs_error_cm": 0.18144770204177338,
+      "maximum_lap_time_s": 29.199697343748582,
+      "failure_reasons": []
+    },
+    "25": {
+      "count": 2000,
+      "pass_count": 2000,
+      "pass_rate": 1.0,
+      "maximum_abs_error_cm": 0.8656317095425088,
+      "p99_maximum_abs_error_cm": 0.6614990474402855,
+      "p95_maximum_abs_error_cm": 0.503289857651624,
+      "mean_maximum_abs_error_cm": 0.18778321611812726,
+      "maximum_lap_time_s": 29.199697343748582,
+      "failure_reasons": []
+    },
+    "30": {
+      "count": 2000,
+      "pass_count": 2000,
+      "pass_rate": 1.0,
+      "maximum_abs_error_cm": 0.8713464107988482,
+      "p99_maximum_abs_error_cm": 0.6441166869460488,
+      "p95_maximum_abs_error_cm": 0.4948076694531771,
+      "mean_maximum_abs_error_cm": 0.18459353064958514,
+      "maximum_lap_time_s": 29.199697343748582,
+      "failure_reasons": []
+    },
+    "40": {
+      "count": 2000,
+      "pass_count": 2000,
+      "pass_rate": 1.0,
+      "maximum_abs_error_cm": 0.9295715855701125,
+      "p99_maximum_abs_error_cm": 0.6812618464769704,
+      "p95_maximum_abs_error_cm": 0.5133350853607546,
+      "mean_maximum_abs_error_cm": 0.19394677823581902,
+      "maximum_lap_time_s": 29.199697343748582,
+      "failure_reasons": []
+    },
+    "50": {
+      "count": 2000,
+      "pass_count": 2000,
+      "pass_rate": 1.0,
+      "maximum_abs_error_cm": 0.8675114133077386,
+      "p99_maximum_abs_error_cm": 0.6547490010105994,
+      "p95_maximum_abs_error_cm": 0.5115129646928795,
+      "mean_maximum_abs_error_cm": 0.2043586595958031,
+      "maximum_lap_time_s": 29.199697343748582,
+      "failure_reasons": []
+    }
+  },
+  "selected_period_ms": 25,
+  "independent_selected_confirmation": {
+    "seed": 20360801,
+    "count": 10000,
+    "summary": {
+      "count": 10000,
+      "pass_count": 10000,
+      "pass_rate": 1.0,
+      "maximum_abs_error_cm": 0.894396480955179,
+      "p99_maximum_abs_error_cm": 0.6499159658114335,
+      "p95_maximum_abs_error_cm": 0.5110397419183044,
+      "mean_maximum_abs_error_cm": 0.18894966782600492,
+      "maximum_lap_time_s": 29.199448068686195,
+      "failure_reasons": []
+    }
+  },
+  "selection_rule": "max pass count, then lower maximum error; exact ties prefer slower UART cadence.",
+  "controller": {
+    "kp": 4.0,
+    "kd": 3.4,
+    "ki": 1.52585,
+    "integral_limit_deg": 2.82408,
+    "integral_leak_per_s": 0.015,
+    "static_min_positive_deg": 6.9977,
+    "static_min_negative_deg": 4.76702,
+    "static_error_cm": 0.65,
+    "static_speed_cmps": 0.49018,
+    "quiet_error_cm": 0.28,
+    "relative_motor_limit_deg": 10.0,
+    "slew_deg_per_second": 220.0,
+    "velocity_filter_alpha": 0.71664,
+    "drive_feedforward_deg_per_cmps2": 0.7,
+    "drive_feedforward_boost_deg_per_cmps2": 0.7,
+    "drive_feedforward_boost_threshold_cmps2": 4.0
+  }
+}

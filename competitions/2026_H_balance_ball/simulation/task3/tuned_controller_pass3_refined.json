@@ -1,0 +1,61 @@
+{
+  "status": "SIMULATION_CANDIDATE_ONLY",
+  "base_json": "<PROJECT_ROOT>\\competitions\\2026_H_balance_ball\\simulation\\task3\\tuned_controller_pass2.json",
+  "objective": 33.42444444444445,
+  "optimizer_message": "Maximum number of iterations has been exceeded.",
+  "controller": {
+    "kp": 1.1465235523002957,
+    "kv": 4.847860951593996,
+    "vmax_plus": 6.6698938712508875,
+    "vmax_minus": 7.368215603778703,
+    "brake_accel_plus": 2.2912744783818035,
+    "brake_accel_minus": 2.249662149571016,
+    "stop_margin_cm": 0.6319468281532289,
+    "friction_feedforward_deg": 1.452565317730476,
+    "static_min_positive_deg": 6.317177817813448,
+    "static_min_negative_deg": 4.409682134954645,
+    "static_error_cm": 0.32,
+    "static_speed_cmps": 0.75,
+    "terminal_distance_cm": 0.5602904622514885,
+    "terminal_motor_limit_deg": 6.624497462818492,
+    "integral_gain": 0.9296468584196631,
+    "integral_limit_deg": 1.7715784956484544,
+    "relative_motor_limit_deg": 10.0,
+    "slew_deg_per_second": 160.0,
+    "plus_window_cm": 0.72,
+    "plus_speed_cmps": 2.6,
+    "plus_settle_s": 0.06,
+    "final_window_cm": 0.7661263022270961,
+    "final_speed_cmps": 2.2401881068983744,
+    "final_settle_s": 0.3
+  },
+  "adversarial_cases": {
+    "count": 108,
+    "pass_count": 108,
+    "reasons": {
+      "pass": 108
+    }
+  },
+  "validation": {
+    "count": 10000,
+    "pass_count": 9678,
+    "pass_rate": 0.9678,
+    "reasons": {
+      "pass": 9678,
+      "final_actual_error": 81,
+      "late": 198,
+      "minus_not_settled": 43
+    },
+    "finish_time_min_s": 3.74,
+    "finish_time_mean_s": 4.486276090101261,
+    "finish_time_max_s": 4.98,
+    "maximum_x_range_cm": [
+      4.157640607033924,
+      5.726542553431645
+    ],
+    "minimum_x_range_cm": [
+      -6.019374027619214,
+      -4.255145094608232
+    ]
+  }
+}
